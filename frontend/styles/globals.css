@@ -1,0 +1,4 @@
+@import "tailwindcss";
+.dock-label {
+  font-size: 2rem;
+}
